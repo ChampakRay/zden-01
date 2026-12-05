@@ -1,0 +1,45 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Backend dependencies
+/backend/vendor/
+
+# Frontend dependencies and build
+/frontend/node_modules/
+/frontend/dist/
+
+# IDE files
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+# Deployment archives and server files
+*.zip
+*.tar.gz
+
+# Deployment/server files
+default.php123
+/index.php
+
+# Laravel generated files
+/backend/bootstrap/cache/*.php
+/backend/storage/framework/cache/*
+/backend/storage/framework/sessions/*
+/backend/storage/framework/views/*
+/backend/storage/logs/*
+
+# Backup files
+*BKP
+*OG
+*9-10-26
+
+# Temporary test files
+/backend/flux-test.json
+/backend/flux-test-output.png
