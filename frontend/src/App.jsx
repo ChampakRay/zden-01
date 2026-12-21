@@ -25,6 +25,7 @@ import AdminGenerations from "./pages/admin/AdminGenerations";
 import AdminAnalytics from "./pages/admin/AdminAnalytics";
 import NotFound from "./pages/NotFound";
 import Library from "./pages/dashboard/Library";
+import Pricing from "./pages/Pricing";
 
 function App() {
     return (
@@ -50,6 +51,11 @@ function App() {
             <Route
                 path="/reset-password/:token"
                 element={<ResetPassword />}
+            />
+
+            <Route
+                path="/pricing" 
+                element={<Pricing />} 
             />
 
             {/* Normal authenticated application */}

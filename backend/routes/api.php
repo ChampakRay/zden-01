@@ -18,6 +18,7 @@ use App\Http\Controllers\Api\Admin\AdminGenerationController;
 use App\Http\Controllers\Api\Admin\AnalyticsController;
 use App\Http\Controllers\Api\PromptSuggestionController;
 use App\Http\Controllers\Api\LibraryController;
+use App\Http\Controllers\Api\PricingController;
 
 Route::post(
     '/register',
@@ -37,6 +38,11 @@ Route::post(
 Route::post(
     '/reset-password',
     [AuthController::class, 'resetPassword']
+);
+
+Route::get(
+    '/pricing',
+    [PricingController::class, 'index']
 );
 
 Route::middleware('auth:sanctum')->group(function () {
@@ -130,6 +136,8 @@ Route::middleware('auth:sanctum')->group(function () {
         '/library/{image}',
         [LibraryController::class, 'destroy']
     );
+
+
 
     Route::post(
     '/prompt-suggestions',

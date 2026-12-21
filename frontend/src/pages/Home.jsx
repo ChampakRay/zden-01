@@ -1390,9 +1390,9 @@ function Home() {
                         Explore
                     </a>
 
-                    <a href="#cta" className="nav-link">
+                    <Link to="/pricing" className="nav-link">
                         Pricing
-                    </a>
+                    </Link>
 
                     <Link to="/login" className="nav-link">
                         Log in

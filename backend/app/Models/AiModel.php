@@ -6,6 +6,7 @@ use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
+use Illuminate\Database\Eloquent\Relations\BelongsToMany;
 
 class AiModel extends Model
 {
@@ -35,5 +36,11 @@ class AiModel extends Model
     public function generations(): HasMany
     {
         return $this->hasMany(Generation::class);
+    }
+    public function plans(): BelongsToMany
+    {
+        return $this->belongsToMany(Plan::class, 'plan_ai_models')
+            ->withPivot('is_enabled')
+            ->withTimestamps();
     }
 }
